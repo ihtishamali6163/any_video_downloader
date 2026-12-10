@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+yt-dlp
+gallery-dl
+httpx
+pydantic
+python-multipart
+streamlit
