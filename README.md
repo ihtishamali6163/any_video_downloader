@@ -11,7 +11,7 @@ Powered by [yt-dlp](https://github.com/yt-dlp/yt-dlp) and [gallery-dl](https://g
 ## Screenshots
 
 <p align="center">
-  <img src="screenshots/image.png" alt="Any Video Downloader home screen" width="800">
+  <img src="D:\MY_PROJECTS\anyvideo downloader\screenshot\image.png" alt="Any Video Downloader home screen" width="800">
 </p>
 
 ## Features
