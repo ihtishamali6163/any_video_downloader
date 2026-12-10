@@ -281,8 +281,6 @@ HERO = """
         </svg>
     </div>
     <h1>Any <span>Video</span> Downloader</h1>
-    <p>Paste a link, choose your format, and save it anywhere on your PC.
-       Powered by yt-dlp and gallery-dl.</p>
 </div>
 """
 
@@ -378,9 +376,3 @@ if clicked:
         st.error(f"Download failed: {_clean_error(exc)}")
     finally:
         shutil.rmtree(workdir, ignore_errors=True)
-
-st.markdown(
-    '<div class="foot">Built with <b>yt-dlp</b> + <b>gallery-dl</b>'
-    ' &nbsp;·&nbsp; Runs locally &nbsp;·&nbsp; Your data never leaves this machine</div>',
-    unsafe_allow_html=True,
-)
