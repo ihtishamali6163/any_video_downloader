@@ -11,7 +11,7 @@ Powered by [yt-dlp](https://github.com/yt-dlp/yt-dlp) and [gallery-dl](https://g
 ## Screenshots
 
 <p align="center">
-  <img src="D:\MY_PROJECTS\anyvideo downloader\screenshot\image.png" alt="Any Video Downloader home screen" width="800">
+  <img src="screenshot/image.png" alt="Any Video Downloader home screen" width="800">
 </p>
 
 ## Features
@@ -47,8 +47,8 @@ anyvideo downloader/
 ├── requirements.txt        # Python dependencies
 ├── .streamlit/
 │   └── config.toml         # Streamlit dark theme config
-├── screenshots/
-│   └── home.png            # README screenshot
+├── screenshot/
+│   └── image.png           # README screenshot
 └── README.md
 ```
 
