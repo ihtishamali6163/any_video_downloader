@@ -30,7 +30,7 @@ def _env_int(name: str, default: int) -> int:
 
 
 MAX_FILES = max(1, _env_int("MAX_FILES", 20))
-MAX_FILE_SIZE_MB = max(1, _env_int("MAX_FILE_SIZE_MB", 500))
+MAX_FILE_SIZE_MB = max(1, _env_int("MAX_FILE_SIZE_MB", 5000))
 MAX_FILE_SIZE = MAX_FILE_SIZE_MB * 1024 * 1024
 DOWNLOAD_TIMEOUT = max(30, _env_int("DOWNLOAD_TIMEOUT_SECONDS", 600))
 COOKIES_FILE = os.getenv("COOKIES_FILE")
